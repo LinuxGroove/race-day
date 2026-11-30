@@ -23,7 +23,7 @@ icon: icon.png
 grade: stable
 confinement: strict
 compression: lzo
-license: MIT AND CC0-1.0 AND Apache-2.0
+license: GPL-3.0-or-later AND MIT AND CC0-1.0 AND Apache-2.0
 website: https://github.com/LinuxGroove/race-day
 source-code: https://github.com/LinuxGroove/race-day
 issues: https://github.com/LinuxGroove/race-day/issues
